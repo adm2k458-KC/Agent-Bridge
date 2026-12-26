@@ -1,0 +1,12 @@
+# Keep the verified RC2 payload byte-identical across checkouts.
+*.py -text
+*.ps1 -text
+*.cmd -text
+requirements*.txt -text
+*.md text eol=lf
+release/README.md -text
+*.png binary
+*.svg text eol=lf
+LICENSE text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf

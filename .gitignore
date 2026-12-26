@@ -1,0 +1,31 @@
+# Local configuration, credentials and worker reports
+.env
+.env.*
+!.env.example
+.state/
+state/
+user-config.json
+projects-config.json
+delivery-config.json
+*.dpapi
+*.sqlite*
+*.db
+*.log
+*.key
+*.pem
+*.pfx
+chrome-profile/
+browser-profile/
+
+# Python, editor and generated release files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.idea/
+dist/
+build/
+Thumbs.db
+Desktop.ini

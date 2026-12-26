@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="268" viewBox="0 0 1280 268" role="img" aria-labelledby="title desc">
+  <title id="title">Agent Bridge</title>
+  <desc id="desc">A suspension bridge connects one MCP endpoint to three Orca workers on Windows.</desc>
+  <defs>
+    <linearGradient id="ocean" x2="100%" y2="50%">
+      <stop stop-color="#0a1627"/><stop offset=".6" stop-color="#0c2535"/><stop offset="1" stop-color="#0b3441"/>
+    </linearGradient>
+    <linearGradient id="cable" gradientUnits="userSpaceOnUse" x1="643" x2="1101"><stop stop-color="#75eed8"/><stop offset="1" stop-color="#66bffc"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#8cd5d8" opacity=".22"/>
+    </pattern>
+    <g id="tower" stroke="#9be1e5" stroke-width="4" stroke-linejoin="round">
+      <path d="M-11 205L-5 63H5L11 205" fill="#122e40"/>
+      <path d="M-16 205H16"/>
+    </g>
+  </defs>
+  <rect width="1280" height="268" rx="22" fill="url(#ocean)"/>
+  <rect x="608" y="12" width="651" height="244" rx="16" fill="url(#grid)"/>
+  <g transform="translate(62 71)" fill="none" stroke="#74efd1" stroke-width="7" stroke-linecap="round">
+    <rect width="96" height="96" rx="26" stroke-width="2" stroke-opacity=".38" fill="#143843"/>
+    <path d="M20 61V41C20 14 76 14 76 41V61M20 50H76"/>
+    <circle cx="20" cy="74" r="6" fill="#74efd1" stroke="none"/>
+    <circle cx="76" cy="74" r="6" fill="#ffd18c" stroke="none"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="184" y="141" font-weight="700" font-size="70" letter-spacing="-2.8" fill="#f3faff">Agent Bridge</text>
+    <text x="68" y="212" font-size="18" font-weight="600" letter-spacing="4" fill="#a8c9d9">MCP <tspan fill="#67e6ca"> / </tspan> ORCA <tspan fill="#67e6ca"> / </tspan> WINDOWS</text>
+  </g>
+  <g fill="none" stroke-linecap="round">
+    <path d="M646 205H744M790 205H856M916 205H966M1010 205H1105M709 217H802M826 217H867M966 217H1030M747 229H784M984 229H1010M666 188H710M813 188H939M1035 188H1089M867 229H920" stroke="#4e9cb6" stroke-width="2" opacity=".5"/>
+    <circle cx="879" cy="95" r="26" fill="#ffd18c"/>
+    <path d="M702 137V157M725 123V157M746 100V157M793 92V157M815 111V157M836 124V157M858 131V157M880 134V157M902 131V157M924 124V157M945 111V157M967 92V157M1013 100V157M1035 123V157M1057 137V157" stroke="#568ea5" stroke-width="2"/>
+    <path d="M643 155Q737 146 770 65Q880 203 990 65Q1028 148 1101 155" stroke="url(#cable)" stroke-width="4"/>
+    <use href="#tower" x="770"/><use href="#tower" x="990"/>
+    <path d="M643 159H1101" stroke="#102a39" stroke-width="14"/>
+    <path d="M643 159H1101" stroke="url(#cable)" stroke-width="6"/>
+    <path d="M1101 159C1152 159 1146 87 1188 87H1210M1101 159H1210M1101 159C1152 159 1146 221 1188 221H1210" stroke="#66bffc" stroke-width="4"/>
+    <g stroke-width="4" fill="#0d2838">
+      <circle cx="643" cy="159" r="11" stroke="#75eed8"/>
+      <circle cx="1101" cy="159" r="9" stroke="#66bffc"/>
+      <circle cx="1210" cy="87" r="8" stroke="#75eed8"/>
+      <circle cx="1210" cy="159" r="8" stroke="#ffd18c"/>
+      <circle cx="1210" cy="221" r="8" stroke="#66bffc"/>
+    </g>
+  </g>
+</svg>
